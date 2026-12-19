@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/(swapnil|simran)", "destination": "/index.html" },
+    { "source": "/hi", "destination": "/index.html" },
+    { "source": "/(swapnil|simran)/hi", "destination": "/index.html" }
+  ]
+}

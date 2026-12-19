@@ -3,18 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Simran weds Swapnil</title>
+<title>Swapnil weds Simran</title>
 <meta name="theme-color" content="#FBF6EC">
-<meta property="og:title" content="Simran weds Swapnil"><meta property="og:description" content="You are invited to celebrate with us.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta property="og:title" content="Swapnil weds Simran"><meta property="og:description" content="You are invited to celebrate with us.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600&text=%E0%A5%A6%E0%A5%A7%E0%A5%A8%E0%A5%A9%E0%A5%AA%E0%A5%AB%E0%A5%AC%E0%A5%AD%E0%A5%AE%E0%A5%AF&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#FBF6EC;--blush:#F2C4C0;--rose:#E79A9A;--sage:#B9CBB5;--green:#3E6B58;--gold:#B8924F;--gold2:#E3C98F;--ink:#3F3434;--plum:#2B2230;
- --serif:'Cormorant Garamond','Tiro Devanagari Hindi',Georgia,serif;--cap:'Cinzel','Tiro Devanagari Hindi',Georgia,serif;--script:'Great Vibes','Tiro Devanagari Hindi',cursive}
+ --serif:'Cormorant Garamond','Noto Serif Devanagari','Tiro Devanagari Hindi',Georgia,serif;--cap:'Cinzel','Noto Serif Devanagari','Tiro Devanagari Hindi',Georgia,serif;--script:'Great Vibes','Noto Serif Devanagari','Tiro Devanagari Hindi',cursive}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--paper)}html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
-body{font-family:var(--serif);color:var(--ink);background:var(--paper) url(assets/paper.webp);background-size:380px;overflow-x:hidden;font-size:clamp(17px,4.4vw,21px);line-height:1.5;-webkit-font-smoothing:antialiased}
-body.hi{font-family:'Tiro Devanagari Hindi',var(--serif)}
+body{font-family:var(--serif);color:var(--ink);background:var(--paper) url(/assets/paper.webp);background-size:380px;overflow-x:hidden;font-size:clamp(17px,4.4vw,21px);line-height:1.5;-webkit-font-smoothing:antialiased}
+body.hi{font-family:'Noto Serif Devanagari','Tiro Devanagari Hindi',var(--serif)}
+body.hi *,body.hi input,body.hi select,body.hi textarea{letter-spacing:0!important;text-transform:none!important;word-spacing:0}
+/* Devanagari has no caps/tracking: bump the tiny Latin-sized labels */
+body.hi .cap{font-size:.84em}body.hi .heroTxt .cap{font-size:.8em}body.hi .hint{font-size:15px}body.hi .ring span{font-size:14px}body.hi .ec .d{font-size:4cqw}
+body.hi label{font-size:15px}body.hi .note h3{font-size:1em}body.hi .tap,body.hi .scratch .lbl,body.hi .btn,body.hi #rsvpPill,body.hi #lang{font-size:14px}body.hi .pill{font-size:clamp(14px,3.6vw,17px)}
+.pill small{white-space:normal}
 img{display:block;max-width:100%;user-select:none;-webkit-user-drag:none}
 .cap{font-family:var(--cap);letter-spacing:.28em;text-transform:uppercase;font-size:.62em;color:var(--gold)}
 h2{font-weight:500;font-size:clamp(34px,8vw,64px);line-height:1.1;color:var(--green)}
@@ -28,22 +33,22 @@ section{position:relative}section[hidden]{display:none}
 #rsvpPill{position:fixed;left:50%;bottom:16px;transform:translate(-50%,90px);z-index:70;font:600 12px var(--cap);letter-spacing:.2em;text-transform:uppercase;padding:13px 26px;border-radius:99px;background:var(--green);color:#fff;text-decoration:none;box-shadow:0 8px 26px rgba(62,107,88,.35);transition:transform .5s}
 #rsvpPill.on{transform:translate(-50%,0)}
 /* ===== INTRO (pinned) ===== */
-#intro{height:100vh;height:100svh;overflow:hidden;background:var(--paper) url(assets/paper.webp);background-size:380px}
+#intro{height:100vh;height:100svh;overflow:hidden;background:var(--paper) url(/assets/paper.webp);background-size:380px}
 #intro .layer{position:absolute;inset:0}
-.ganline{position:absolute;top:11%;width:100%;text-align:center;font-family:'Tiro Devanagari Hindi',serif;color:var(--gold);font-size:clamp(18px,4.6vw,26px)}
+.ganline{position:absolute;top:11%;width:100%;text-align:center;font-family:'Noto Serif Devanagari','Tiro Devanagari Hindi',serif;color:var(--gold);font-size:clamp(18px,4.6vw,26px)}
 .ganline img{width:70px;margin:0 auto 6px}
 .env{position:absolute;left:50%;top:58%;width:min(86vw,520px);aspect-ratio:3/2;transform:translate(-50%,-50%);perspective:1400px}
 .env>*{position:absolute}
-.env .back{inset:0;border-radius:6px;background:linear-gradient(rgba(242,196,192,.35),rgba(242,196,192,.35)),url(assets/lining.webp);background-size:auto,150px;box-shadow:0 30px 60px rgba(63,52,52,.25);z-index:1}
+.env .back{inset:0;border-radius:6px;background:linear-gradient(rgba(242,196,192,.35),rgba(242,196,192,.35)),url(/assets/lining.webp);background-size:auto,150px;box-shadow:0 30px 60px rgba(63,52,52,.25);z-index:1}
 .env .front{inset:0;z-index:3;filter:drop-shadow(0 -2px 3px rgba(63,52,52,.12))}
-.env .front i{position:absolute;inset:0;background:#F6E1DA url(assets/paper.webp);background-size:300px;border-radius:6px;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
+.env .front i{position:absolute;inset:0;background:#F6E1DA url(/assets/paper.webp);background-size:300px;border-radius:6px;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
 .env .flap{left:0;top:0;width:100%;height:57%;z-index:4;transform-origin:50% 0;transform-style:preserve-3d}
-.env .flap i{position:absolute;inset:0;background:#F1D4CC url(assets/paper.webp);background-size:300px;clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 6px 6px rgba(63,52,52,.2))}
+.env .flap i{position:absolute;inset:0;background:#F1D4CC url(/assets/paper.webp);background-size:300px;clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 6px 6px rgba(63,52,52,.2))}
 .env .seal{left:50%;top:57%;width:23%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:5;cursor:pointer;filter:drop-shadow(0 6px 8px rgba(63,52,52,.35))}
 .seal img{position:absolute;inset:0;width:100%;height:100%}
 .seal .sl{clip-path:polygon(0 0,52% 0,46% 18%,56% 34%,45% 52%,55% 70%,47% 86%,52% 100%,0 100%)}
 .seal .sr{clip-path:polygon(52% 0,100% 0,100% 100%,52% 100%,47% 86%,55% 70%,45% 52%,56% 34%,46% 18%)}
-.invcard{position:absolute;left:50%;top:50%;width:90%;aspect-ratio:2/3;margin:0;z-index:2;container-type:inline-size;background:url(assets/card.webp) center/100% 100%;box-shadow:0 20px 50px rgba(63,52,52,.28);border-radius:4px}
+.invcard{position:absolute;left:50%;top:50%;width:90%;aspect-ratio:2/3;margin:0;z-index:2;container-type:inline-size;background:url(/assets/card.webp) center/100% 100%;box-shadow:0 20px 50px rgba(63,52,52,.28);border-radius:4px}
 .invcard .g{position:absolute;left:50%;top:11.4%;width:19cqw;transform:translate(-50%,-50%)}
 .invcard .t{position:absolute;left:15%;right:15%;top:22%;bottom:12%;display:flex;flex-direction:column;justify-content:center;text-align:center}
 .invcard .t p{font-size:4.1cqw;line-height:1.35;color:#5a4a48}
@@ -67,11 +72,12 @@ section{position:relative}section[hidden]{display:none}
 #heroStage .veil{position:absolute;inset:0;background:linear-gradient(rgba(251,246,236,.55),transparent 38%,transparent 70%,rgba(43,34,48,.25))}
 .toran{position:absolute;top:0;left:50%;width:min(112vw,680px);transform:translateX(-50%)}
 .mand{position:absolute;left:50%;top:7%;width:min(120vw,760px);transform:translateX(-50%);opacity:.55;mix-blend-mode:multiply}
-.heroTxt{position:absolute;left:0;right:0;top:calc(min(112vw,680px)*.3);text-align:center;padding:0 16px;color:var(--green)}
+.heroTxt{z-index:3;position:absolute;left:0;right:0;top:calc(min(112vw,680px)*.3);text-align:center;padding:0 16px;color:var(--green)}
 .heroTxt:before{content:'';position:absolute;left:50%;top:-6%;width:min(120vw,720px);height:112%;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(251,246,236,.88),rgba(251,246,236,.6) 55%,transparent);z-index:-1;filter:blur(8px)}
 .heroTxt .cap{color:var(--gold);display:block;margin-bottom:6px;font-size:.56em}
 .heroTxt .n{font-family:var(--script);font-size:clamp(54px,min(15vw,10vh),120px);line-height:.95;color:#254a3b;text-shadow:0 0 18px rgba(251,246,236,1),0 0 6px rgba(251,246,236,.9)}
-body.hi .heroTxt .n{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(46px,12vw,110px)}
+body.hi .heroTxt .n{font-family:'Noto Serif Devanagari','Tiro Devanagari Hindi',serif;font-size:clamp(40px,min(11vw,8vh),92px);line-height:1.05}
+body.hi .pill small{font-size:.8em}
 .heroTxt .w{font:italic clamp(20px,5vw,30px) var(--serif);color:var(--ink);text-shadow:0 1px 10px rgba(251,246,236,.95)}
 .pill{display:inline-block;margin-top:12px;padding:12px 26px;border:1px solid var(--gold);border-radius:99px;background:rgba(251,246,236,.82);backdrop-filter:blur(6px);font:600 clamp(11px,2.9vw,14px) var(--cap);letter-spacing:.2em;color:var(--green)}
 .pill small{display:block;font:italic 400 .95em var(--serif);letter-spacing:.06em;color:var(--ink);margin-top:2px;text-transform:none}
@@ -80,7 +86,7 @@ body.hi .heroTxt .n{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(46
 #date{padding:110px 0 100px;text-align:center}
 #date .sub{margin:10px 0 28px;color:#6b5a58;font-style:italic}
 .scratch{position:relative;width:min(86vw,440px);aspect-ratio:3/2;margin:auto;border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(63,52,52,.22)}
-.scratch .under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#FFFBF2 url(assets/paper.webp);background-size:300px;border:1px solid var(--gold2);border-radius:16px}
+.scratch .under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#FFFBF2 url(/assets/paper.webp);background-size:300px;border:1px solid var(--gold2);border-radius:16px}
 .scratch .under b{font:500 clamp(34px,10vw,54px) var(--serif);color:var(--green);letter-spacing:.06em}
 .scratch .under span{font:italic clamp(18px,5vw,24px) var(--serif);color:var(--gold)}
 .scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .9s}
@@ -102,7 +108,7 @@ body.hi .heroTxt .n{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(46
 #celeb .head{position:absolute;top:5.5vh;left:0;right:0;text-align:center;z-index:3}
 #celeb .head h2{font-size:clamp(32px,6vw,52px)}
 .track{position:absolute;left:0;top:19vh;display:flex;gap:min(7vw,60px);padding:0 calc(50vw - min(39vw,170px));will-change:transform}
-.ec{flex:none;height:min(60vh,560px);aspect-ratio:2/3;container-type:inline-size;background:url(assets/card.webp) center/100% 100%;position:relative;transform:scale(.86);opacity:.62;transition:transform .5s,opacity .5s;filter:drop-shadow(0 14px 22px rgba(63,52,52,.2))}
+.ec{flex:none;height:min(60vh,560px);aspect-ratio:2/3;container-type:inline-size;background:url(/assets/card.webp) center/100% 100%;position:relative;transform:scale(.86);opacity:.62;transition:transform .5s,opacity .5s;filter:drop-shadow(0 14px 22px rgba(63,52,52,.2))}
 .ec.on{transform:scale(1);opacity:1}
 .ec .gm{position:absolute;left:50%;top:11.4%;width:19cqw;transform:translate(-50%,-50%)}
 .ec .tx{position:absolute;left:15%;right:15%;top:25%;text-align:center}
@@ -160,7 +166,7 @@ details p{margin-top:10px;color:#5a4a48}
 #rsvp{padding:60px 0 120px;background:linear-gradient(var(--paper),#F4E1DC)}
 .scroll{width:min(90vw,520px);margin:34px auto 0}
 .scroll>img{width:100%}
-.paper{overflow:hidden;max-height:0;margin:-4px 3.5%;background:#FFFBF2 url(assets/paper.webp);background-size:300px;border-left:3px double var(--gold2);border-right:3px double var(--gold2)}
+.paper{overflow:hidden;max-height:0;margin:-4px 3.5%;background:#FFFBF2 url(/assets/paper.webp);background-size:300px;border-left:3px double var(--gold2);border-right:3px double var(--gold2)}
 .paper form{padding:26px 22px 20px}
 label{display:block;font:600 11px var(--cap);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:16px 0 6px}
 input,select,textarea{width:100%;padding:13px 14px;border:1px solid rgba(184,146,79,.5);border-radius:10px;background:rgba(255,255,255,.85);font:inherit;font-size:16px;color:var(--ink)}
@@ -169,15 +175,16 @@ textarea{min-height:84px;resize:vertical}
 .chk input{width:auto}
 .paper .btn{width:100%;text-align:center;margin-top:22px}
 /* ===== CLOSING ===== */
-#close{padding:100px 0 140px;text-align:center;background:var(--paper) url(assets/paper.webp);background-size:380px}
+#close{padding:100px 0 140px;text-align:center;background:var(--paper) url(/assets/paper.webp);background-size:380px}
 #close .seal{width:110px;margin:0 auto 24px;filter:drop-shadow(0 8px 10px rgba(63,52,52,.3))}
-#close .hi1{font-family:'Tiro Devanagari Hindi',serif;color:var(--gold);font-size:1.3em}
+#close .hi1{font-family:'Noto Serif Devanagari','Tiro Devanagari Hindi',serif;color:var(--gold);font-size:1.3em}
 #close .nm{font:clamp(60px,16vw,120px)/1 var(--script);color:var(--green);margin:14px 0 6px}
-body.hi #close .nm{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(40px,11vw,80px)}
+body.hi #close .nm{font-family:'Noto Serif Devanagari','Tiro Devanagari Hindi',serif;font-size:clamp(40px,11vw,80px)}
 #close .tag{margin-top:20px;font:600 12px var(--cap);letter-spacing:.24em;color:var(--gold)}
 
 /* ===== themed controls ===== */
 input,select,textarea{font-family:var(--serif);font-size:17px;padding:14px 16px;border:1px solid rgba(184,146,79,.5);border-radius:12px;background:rgba(255,255,255,.92);color:var(--ink);outline:0;transition:border-color .25s,box-shadow .25s,background .25s;-webkit-appearance:none;appearance:none;box-shadow:inset 0 1px 3px rgba(63,52,52,.06)}
+input{font-variant-numeric:lining-nums}
 input::placeholder,textarea::placeholder{color:#b8a898;font-style:italic}
 input:focus,select:focus,textarea:focus{border-color:var(--gold);background:#fff;box-shadow:0 0 0 4px rgba(227,201,143,.38)}
 select{padding-right:44px;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'%3E%3Cpath d='M1 1.5l7 7 7-7' fill='none' stroke='%23B8924F' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 16px center;cursor:pointer}
@@ -222,15 +229,15 @@ label{letter-spacing:.2em}
 <!-- ===== INTRO ===== -->
 <section id="intro">
  <div class="layer" id="envStage">
-  <div class="ganline" id="gan"><img src="assets/ganesh.webp" alt=""><span data-hi="॥ श्री गणेशाय नमः ॥">॥ श्री गणेशाय नमः ॥</span></div>
+  <div class="ganline" id="gan"><img src="/assets/ganesh.webp" alt=""><span data-hi="॥ श्री गणेशाय नमः ॥">॥ श्री गणेशाय नमः ॥</span></div>
   <div class="env" id="env">
    <div class="back"></div>
    <div class="invcard" id="card">
-    <img class="g" src="assets/ganesh.webp" alt="">
+    <img class="g" src="/assets/ganesh.webp" alt="">
     <div class="t">
      <p data-hi="दोनों परिवारों के साथ">Together with their families</p>
      <span class="cap" data-hi="आपको सादर आमंत्रित करते हैं">request the honour of your presence</span>
-     <div class="nm"><span data-hi="सिमरन">Simran</span><small data-hi="परिणय">weds</small><span data-hi="स्वप्निल">Swapnil</span></div>
+     <div class="nm"><span data-hi="स्वप्निल">Swapnil</span><small data-hi="परिणय">weds</small><span data-hi="सिमरन">Simran</span></div>
      <hr>
      <p id="cardDates">9 · 10 · 11</p>
      <p class="cap" id="cardMonth" style="margin-top:2cqw">[Month Year]</p>
@@ -238,28 +245,28 @@ label{letter-spacing:.2em}
    </div>
    <div class="front"><i></i></div>
    <div class="flap"><i></i></div>
-   <div class="seal" id="seal"><img class="sl" src="assets/seal.webp" alt="Open the invitation"><img class="sr" src="assets/seal.webp" alt=""></div>
+   <div class="seal" id="seal"><img class="sl" src="/assets/seal.webp" alt="Open the invitation"><img class="sr" src="/assets/seal.webp" alt=""></div>
   </div>
   <div class="hint" id="hint1"><span data-hi="धीरे स्क्रॉल करें, या मुहर दबाएँ">Scroll slowly, or tap the seal</span></div>
  </div>
  <div class="layer" id="heroStage">
-  <img class="bg" id="heroBg" src="assets/hero-scene.webp" alt="">
+  <img class="bg" id="heroBg" src="/assets/hero-scene.webp" alt="">
   <div class="veil"></div>
-  <img class="mand" id="mand" src="assets/mandala.webp" alt="">
-  <img class="toran" id="toran" src="assets/toran.webp" alt="">
+  <img class="mand" id="mand" src="/assets/mandala.webp" alt="">
+  <img class="toran" id="toran" src="/assets/toran.webp" alt="">
   <div class="heroTxt">
    <span class="cap" id="h1" data-hi="॥ शुभ विवाह ॥">॥ शुभ विवाह ॥</span>
-   <div class="n" id="h2"><span data-hi="सिमरन">Simran</span></div>
+   <div class="n" id="h2"><span data-hi="स्वप्निल">Swapnil</span></div>
    <div class="w" id="h3" data-hi="परिणय">weds</div>
-   <div class="n" id="h4"><span data-hi="स्वप्निल">Swapnil</span></div>
+   <div class="n" id="h4"><span data-hi="सिमरन">Simran</span></div>
    <div class="pill" id="h5"><span id="heroDates">9 – 11</span> <span id="heroMonth">[Month Year]</span><small id="heroVenue">[Venue] · [City]</small></div>
   </div>
-  <img class="couple" id="couple" src="assets/couple.webp" alt="">
+  <img class="couple" id="couple" src="/assets/couple.webp" alt="">
  </div>
  <div class="layer" id="winStage">
-  <div class="winbox" id="winbox"><picture><source media="(min-aspect-ratio:5/4)" srcset="assets/window-wide.webp"><img src="assets/window-tall.webp" alt=""></picture></div>
-  <img class="drape" id="dL" src="assets/drape-left.webp" alt="">
-  <img class="drape" id="dR" src="assets/drape-left.webp" alt="">
+  <div class="winbox" id="winbox"><picture><source media="(min-aspect-ratio:5/4)" srcset="/assets/window-wide.webp"><img src="/assets/window-tall.webp" alt=""></picture></div>
+  <img class="drape" id="dL" src="/assets/drape-left.webp" alt="">
+  <img class="drape" id="dR" src="/assets/drape-left.webp" alt="">
   <div class="hint" id="hint2"><span data-hi="भीतर आइए, स्क्रॉल करें">Scroll to enter</span></div>
  </div>
 </section>
@@ -290,7 +297,7 @@ label{letter-spacing:.2em}
  <div class="track" id="track"></div>
  <div class="road"><i id="roadFill"></i></div>
  <div class="proc" id="proc">
-  <img src="assets/dhol.webp" alt=""><img src="assets/groom-walk.webp" alt=""><img src="assets/bride-walk.webp" alt=""><img class="el" src="assets/elephant.webp" alt="">
+  <img src="/assets/dhol.webp" alt=""><img src="/assets/groom-walk.webp" alt=""><img src="/assets/bride-walk.webp" alt=""><img class="el" src="/assets/elephant.webp" alt="">
  </div>
 </section>
 
@@ -299,15 +306,15 @@ label{letter-spacing:.2em}
  <div class="center"><p class="cap" style="color:var(--gold2)" id="vwhen" data-hi="जो वादे हमने एक-दूसरे से किए">The promises we made each other</p><h2 data-hi="हमारे सात वचन">Our seven promises</h2></div>
  <div class="vrow">
   <div class="orb"><svg viewBox="0 0 100 100"><circle class="ring0" cx="50" cy="50" r="47"/><circle class="ring1" id="orbit" cx="50" cy="50" r="47"/><g id="beads"></g></svg>
-   <div class="med"><img src="assets/mandap.webp" alt=""></div></div>
+   <div class="med"><img src="/assets/mandap.webp" alt=""></div></div>
   <div class="vtxt" id="vtxt"></div>
  </div>
 </div></section>
 
 <!-- ===== VENUE ===== -->
 <section id="venue">
- <img class="bg" id="vbg" src="assets/venue-night.webp" alt=""><div class="sh"></div>
- <img class="lant" id="lL" src="assets/lanterns.webp" alt=""><img class="lant" id="lR" src="assets/lanterns.webp" alt="">
+ <img class="bg" id="vbg" src="/assets/venue-night.webp" alt=""><div class="sh"></div>
+ <img class="lant" id="lL" src="/assets/lanterns.webp" alt=""><img class="lant" id="lR" src="/assets/lanterns.webp" alt="">
  <div class="vpin"><div class="varch">
   <p class="cap" data-hi="स्थान">The venue</p>
   <h2 id="vname">[Venue], [City]</h2>
@@ -332,7 +339,7 @@ label{letter-spacing:.2em}
 <section id="rsvp"><div class="wrap center">
  <p class="cap" data-hi="कृपया उत्तर दें">Kindly respond</p><h2 data-hi="आपके आने की प्रतीक्षा">We hope you can come</h2>
  <div class="scroll" id="scrl">
-  <img src="assets/roller.webp" alt="">
+  <img src="/assets/roller.webp" alt="">
   <div class="paper" id="paper"><form id="rf" style="text-align:left">
    <label data-hi="पूरा नाम">Full name</label><input id="fn" required autocomplete="name">
    <label data-hi="फ़ोन">Phone</label><input id="fp" type="tel" autocomplete="tel">
@@ -345,22 +352,22 @@ label{letter-spacing:.2em}
    <label data-hi="आशीर्वाद">Blessings for the couple</label><textarea id="fb"></textarea>
    <button class="btn" type="submit" data-hi="व्हाट्सऐप पर भेजें">Send on WhatsApp</button>
   </form></div>
-  <img src="assets/roller.webp" alt="" style="margin-top:-4px">
+  <img src="/assets/roller.webp" alt="" style="margin-top:-4px">
  </div>
 </div></section>
 
 <!-- ===== CLOSING ===== -->
 <section id="close"><div class="wrap">
- <img class="seal" src="assets/seal.webp" alt="">
+ <img class="seal" src="/assets/seal.webp" alt="">
  <p class="hi1">आपकी उपस्थिति प्रार्थनीय है</p>
  <p style="margin-top:6px;font-style:italic" data-hi="आपका आना हमारा सबसे बड़ा आशीर्वाद है।">Your presence is our greatest blessing.</p>
- <div class="nm"><span data-hi="सिमरन">Simran</span> &amp; <span data-hi="स्वप्निल">Swapnil</span></div>
+ <div class="nm"><span data-hi="स्वप्निल">Swapnil</span> &amp; <span data-hi="सिमरन">Simran</span></div>
  <p class="cap" id="withLove" data-hi="[परिवार] और [परिवार] की ओर से स्नेह सहित">With love · [Family] &amp; [Family]</p>
- <img src="assets/divider.webp" alt="" style="width:min(80vw,380px);margin:24px auto 0">
- <p class="tag">#SimranWedsSwapnil</p>
+ <img src="/assets/divider.webp" alt="" style="width:min(80vw,380px);margin:24px auto 0">
+ <p class="tag">#SwapnilWedsSimran</p>
 </div></section>
 
-<script src="assets/lib/gsap.min.js"></script><script src="assets/lib/ScrollTrigger.min.js"></script><script src="assets/lib/lenis.min.js"></script>
+<script src="/assets/lib/gsap.min.js"></script><script src="/assets/lib/ScrollTrigger.min.js"></script><script src="/assets/lib/lenis.min.js"></script>
 <script>
 /* ============ EDIT HERE ============ */
 const CFG={
@@ -373,29 +380,37 @@ const CFG={
  mapsQuery:'',                   // exact venue name/address for the Maps button
 };
 const EVENTS=[
- {img:'assets/scene-1.webp',d:['9th','९ तारीख'],n:['Engagement Ceremony','सगाई समारोह'],w:['8:00 PM onwards','रात ८:०० बजे से']},
- {img:'assets/scene-3.webp',d:['10th','१० तारीख'],n:['Carnival','कार्निवल'],w:['11:00 AM onwards','सुबह ११:०० बजे से']},
- {img:'assets/scene-4.webp',d:['10th · Evening','१० तारीख · संध्या'],n:['Sangeet','संगीत'],w:['8:00 PM onwards','रात ८:०० बजे से']},
- {img:'assets/cocktail.webp',d:['10th · Evening','१० तारीख · संध्या'],n:['Cocktail','कॉकटेल'],w:['Timing to be confirmed','समय शीघ्र सूचित']},
- {img:'assets/varmala.webp',d:['11th','११ तारीख'],n:['Varmala','वरमाला'],w:['8:00 PM · followed by photographs and dinner','रात ८:०० बजे · फिर चित्र और भोजन']},
- {img:'assets/mandap.webp',d:['11th · Midnight','११ तारीख · मध्यरात्रि'],n:['Pheras','फेरे'],w:['12:00 AM','रात १२:०० बजे']},
- {img:'assets/vidai.webp',d:['The next morning','अगली सुबह'],n:['Vidai','विदाई'],w:['After the pheras','फेरों के बाद']},
+ {img:'/assets/scene-1.webp',d:['9th','९ तारीख'],n:['Engagement Ceremony','सगाई समारोह'],w:['8:00 PM onwards','रात ८:०० बजे से']},
+ {img:'/assets/scene-3.webp',d:['10th','१० तारीख'],n:['Carnival','कार्निवल'],w:['11:00 AM onwards','सुबह ११:०० बजे से']},
+ {img:'/assets/scene-4.webp',d:['10th · Evening','१० तारीख · संध्या'],n:['Sangeet','संगीत'],w:['8:00 PM onwards','रात ८:०० बजे से']},
+ {img:'/assets/cocktail.webp',d:['10th · Evening','१० तारीख · संध्या'],n:['Cocktail','कॉकटेल'],w:['Timing to be confirmed','समय शीघ्र सूचित']},
+ {img:'/assets/varmala.webp',d:['11th','११ तारीख'],n:['Varmala','वरमाला'],w:['8:00 PM · followed by photographs and dinner','रात ८:०० बजे · फिर चित्र और भोजन']},
+ {img:'/assets/mandap.webp',d:['11th · Midnight','११ तारीख · मध्यरात्रि'],n:['Pheras','फेरे'],w:['12:00 AM','रात १२:०० बजे']},
+ {img:'/assets/vidai.webp',d:['The next morning','अगली सुबह'],n:['Vidai','विदाई'],w:['After the pheras','फेरों के बाद']},
 ];
 const VOWS=[1,2,3,4,5,6,7].map(i=>[`Promise ${i}`,`वचन ${i}`,'[To be added by Simran and Swapnil]','[स्वप्निल और सिमरन द्वारा जोड़ा जाएगा]']);
 const NOTES=[
  [['Stay','ठहरना'],['Rooms are arranged for the guests concerned. The details will reach you directly.','जिन अतिथियों के लिए कमरे तय हैं, उन्हें जानकारी सीधे पहुँचा दी जाएगी।']],
  [['Parking','पार्किंग'],['Parking and valet parking are available at the venue.','स्थल पर पार्किंग और वैले पार्किंग उपलब्ध है।']],
- [['Food','भोजन'],['Vegetarian and non-vegetarian options. Please tell us in the RSVP.','शाकाहारी और मांसाहारी विकल्प। कृपया RSVP में बताएँ।']],
+ [['Food','भोजन'],['Vegetarian and non-vegetarian options. Please tell us in the RSVP.','शाकाहारी और मांसाहारी विकल्प। कृपया अपना चुनाव उत्तर फ़ॉर्म में बताएँ।']],
 ];
 const FAQ=[
- [['Can I bring a plus one?','क्या मैं किसी को साथ ला सकता/सकती हूँ?'],['Please mention everyone in your party by name in the RSVP.','कृपया RSVP में अपने साथ आने वाले सभी का नाम लिखें।']],
+ [['Can I bring a plus one?','क्या मैं किसी को साथ ला सकता/सकती हूँ?'],['Please mention everyone in your party by name in the RSVP.','कृपया उत्तर फ़ॉर्म में अपने साथ आने वाले सभी का नाम लिखें।']],
  [['Will there be photographers?','क्या फ़ोटोग्राफ़र होंगे?'],['Yes. Please keep your phones away, so that you are fully present with us.','जी हाँ। कृपया फ़ोन दूर रखें, ताकि आप पूरी तरह हमारे साथ रहें।']],
- [['Who do I contact?','किससे संपर्क करें?'],['Message or WhatsApp us using the RSVP button.','RSVP बटन से हमें संदेश या व्हाट्सऐप करें।']],
+ [['Who do I contact?','किससे संपर्क करें?'],['Message or WhatsApp us using the RSVP button.','उत्तर बटन से हमें संदेश या व्हाट्सऐप करें।']],
 ];
 /* ================================== */
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---- variant from URL: / and /hi = Swapnil first; /simran and /simran/hi = Simran first. ?order= & ?lang= also work. ---- */
+const Q=new URLSearchParams(location.search),PATH=location.pathname.toLowerCase();
+const ORDER=Q.get('order')||(/\/simran(\/|$)/.test(PATH)?'simran':'swapnil');
+const NAMES=ORDER==='simran'?['Simran','Swapnil']:['Swapnil','Simran'];
+const LANG0=Q.get('lang')||(/\/hi\/?$/.test(PATH)?'hi':'en');
 let hi=false;
+if(ORDER==='simran'){ [['#card .nm'],['#h2','#h4'],['#close .nm']].forEach(g=>{const sp=g.length>1?g.map(x=>$(x+' span')):$$(g[0]+' span');const[a,b]=[sp[0],sp[sp.length-1]];
+  [a.textContent,b.textContent]=[b.textContent,a.textContent];[a.dataset.hi,b.dataset.hi]=[b.dataset.hi,a.dataset.hi]})}
+document.title=NAMES[0]+' weds '+NAMES[1];$('.tag').textContent='#'+NAMES[0]+'Weds'+NAMES[1];
 /* ---- build from config ---- */
 const L=a=>hi?a[1]:a[0];
 function setText(el,a){el.dataset.en=a[0];el.dataset.hi=a[1];el.textContent=a[hi?1:0]}
@@ -403,7 +418,7 @@ function setText(el,a){el.dataset.en=a[0];el.dataset.hi=a[1];el.textContent=a[hi
 ['cardMonth','heroMonth','sdMonth'].forEach(id=>setText($('#'+id),CFG.month));
 setText($('#heroVenue'),CFG.venue);setText($('#vname'),CFG.venue);
 setText($('#heroDates'),CFG.range);
-$('#track').innerHTML=EVENTS.map((e,i)=>`<div class="ec"><img class="gm" src="assets/ganesh.webp" alt=""><div class="tx"><div class="d" data-hi="${e.d[1]}">${e.d[0]}</div><h3 data-hi="${e.n[1]}">${e.n[0]}</h3><div class="w" data-hi="${e.w[1]}">${e.w[0]}</div></div><img class="sc" src="${e.img}" alt=""></div>`).join('');
+$('#track').innerHTML=EVENTS.map((e,i)=>`<div class="ec"><img class="gm" src="/assets/ganesh.webp" alt=""><div class="tx"><div class="d" data-hi="${e.d[1]}">${e.d[0]}</div><h3 data-hi="${e.n[1]}">${e.n[0]}</h3><div class="w" data-hi="${e.w[1]}">${e.w[0]}</div></div><img class="sc" src="${e.img}" alt=""></div>`).join('');
 $('#notesGrid').innerHTML=NOTES.map(n=>`<div class="note"><h3 data-hi="${n[0][1]}">${n[0][0]}</h3><p data-hi="${n[1][1]}">${n[1][0]}</p></div>`).join('');
 $('#faqList').innerHTML=FAQ.map(f=>`<details><summary><span data-hi="${f[0][1]}">${f[0][0]}</span></summary><p data-hi="${f[1][1]}">${f[1][0]}</p></details>`).join('');
 $('#fe').innerHTML=EVENTS.map((e,i)=>`<label><input type="checkbox" value="${e.n[0]}" checked><span data-hi="${e.n[1]}">${e.n[0]}</span></label>`).join('');
@@ -418,15 +433,17 @@ $('#rings').innerHTML=[['Days','दिन'],['Hours','घंटे'],['Minutes',
 const target=CFG.weddingDate?new Date(CFG.weddingDate):new Date(Date.now()+57*864e5);
 const RB=$$('.ring b'),RP=$$('.ring .pr'),MAXV=[365,24,60,60];
 function tick(){let s=Math.max(0,(target-Date.now())/1000|0);const v=[s/86400|0,s%86400/3600|0,s%3600/60|0,s%60];
- v.forEach((n,i)=>{RB[i].textContent=String(n).padStart(2,'0');RP[i].style.strokeDashoffset=289*(1-Math.min(1,n/MAXV[i]))})}
+ v.forEach((n,i)=>{RB[i].textContent=String(n).padStart(2,'0').replace(/\d/g,d=>hi?'०१२३४५६७८९'[d]:d);RP[i].style.strokeDashoffset=289*(1-Math.min(1,n/MAXV[i]))})}
 tick();setInterval(tick,1000);
 /* ---- language ---- */
 const T=$$('[data-hi]');T.forEach(e=>{if(!e.dataset.en)e.dataset.en=e.textContent});
 function setLang(h){hi=h;document.body.classList.toggle('hi',h);document.documentElement.lang=h?'hi':'en';
  T.forEach(e=>e.textContent=h?e.dataset.hi:e.dataset.en);$('#lang').textContent=h?'English':'हिन्दी';
  const f=$('#withLove');if(!h)f.innerHTML='With love · [Family] &amp; [Family]'}
-$('#lang').onclick=()=>setLang(!hi);
-setLang(new URLSearchParams(location.search).get('lang')==='hi');
+function syncURL(){if(!/^\/((simran|swapnil)(\/hi)?|hi)?\/?$/i.test(PATH))return;
+ const p=(ORDER==='simran'?'/simran':'')+(hi?'/hi':'');history.replaceState(null,'',(p||'/')+location.search.replace(/[?&]?(lang|order)=[^&]*/g,'').replace(/^&/,'?'))}
+$('#lang').onclick=()=>{setLang(!hi);syncURL()};
+setLang(LANG0==='hi');
 /* ---- smooth scroll ---- */
 gsap.registerPlugin(ScrollTrigger);
 const lenis=new Lenis({lerp:.09,smoothWheel:!reduce});
@@ -476,7 +493,7 @@ ScrollTrigger.create({trigger:'#date',start:'top 80%',end:'#rsvp top 60%',onTogg
 $$('.reveal').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
 /* ---- SCRATCH ---- */
 (function(){const box=$('#scratch'),cv=$('#sc'),cx=cv.getContext('2d',{willReadFrequently:true});let drawing=false,done=false,moved=false;
- const foil=new Image();foil.src='assets/foil.webp';
+ const foil=new Image();foil.src='/assets/foil.webp';
  function init(){const r=box.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);cv.width=r.width*d;cv.height=r.height*d;
   cx.globalCompositeOperation='source-over';
   if(foil.complete&&foil.naturalWidth)cx.drawImage(foil,0,0,cv.width,cv.height);else{cx.fillStyle='#C9A24D';cx.fillRect(0,0,cv.width,cv.height)}}
@@ -513,11 +530,11 @@ gsap.to('#vbg',{yPercent:8,ease:'none',scrollTrigger:{trigger:'#venue',scrub:tru
 /* ---- RSVP unroll ---- */
 gsap.fromTo('#paper',{maxHeight:0},{maxHeight:()=>$('#paper').scrollHeight+40,ease:'none',scrollTrigger:{trigger:'#scrl',start:'top 70%',end:'top 15%',scrub:.6,invalidateOnRefresh:true}});
 $('#rf').onsubmit=e=>{e.preventDefault();const ev=$$('#fe input:checked').map(i=>i.value).join(', ');
- const msg=`RSVP · Simran weds Swapnil\nName: ${$('#fn').value}\nPhone: ${$('#fp').value}\n${$('#fa').value}\nCelebrations: ${ev||'-'}\nGuests: ${$('#fg').value}\nMeal: ${$('#fm').value}\nBlessing: ${$('#fb').value}`;
+ const msg=`RSVP · ${NAMES[0]} weds ${NAMES[1]}\nName: ${$('#fn').value}\nPhone: ${$('#fp').value}\n${$('#fa').value}\nCelebrations: ${ev||'-'}\nGuests: ${$('#fg').value}\nMeal: ${$('#fm').value}\nBlessing: ${$('#fb').value}`;
  location.href=`https://wa.me/${CFG.rsvpPhone}?text=`+encodeURIComponent(msg)};
 /* ---- PETALS ---- */
 const pc=$('#petals'),px=pc.getContext('2d');let PW,PH;const rs=()=>{PW=pc.width=innerWidth;PH=pc.height=innerHeight};rs();addEventListener('resize',rs);
-const SP=Array.from({length:12},(_,i)=>{const m=new Image();m.src=`assets/petals/p${i+1}.webp`;return m});
+const SP=Array.from({length:12},(_,i)=>{const m=new Image();m.src=`/assets/petals/p${i+1}.webp`;return m});
 const mk=(burstX)=>({x:burstX!=null?burstX:Math.random()*PW,y:burstX!=null?0:-30-Math.random()*PH,vx:0,vy:0,s:.5+Math.random()*.5,w:Math.random()*6,r:Math.random()*6,vr:(Math.random()-.5)*.03,im:SP[Math.random()*12|0],sz:20+Math.random()*22});
 let PL=Array.from({length:reduce?0:(innerWidth<600?10:22)},()=>{const p=mk();p.y=Math.random()*PH;return p}),mx=-999,my=-999;
 addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY});
